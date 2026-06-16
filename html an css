@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Invoice Design</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f5f5f5;
+    padding:30px;
+}
+
+.invoice{
+    width:700px;
+    margin:auto;
+    background:white;
+    box-shadow:0 0 10px rgba(0,0,0,0.2);
+}
+
+/* Header */
+
+.header{
+    height:220px;
+    background:linear-gradient(to right,#0052ff,#00c6ff);
+    position:relative;
+    overflow:hidden;
+}
+
+.header-text{
+    color:white;
+    padding:50px 40px;
+}
+
+.header-text h1{
+    font-size:55px;
+    line-height:60px;
+}
+
+.header-text p{
+    font-size:20px;
+}
+
+/* Top Right Image */
+
+.header img{
+    position:absolute;
+    top:15px;
+    right:20px;
+    width:280px;
+}
+
+/* Blue strips */
+
+.strip1{
+    position:absolute;
+    bottom:0;
+    left:220px;
+    width:180px;
+    height:18px;
+    background:#0066ff;
+    border-radius:10px 10px 0 0;
+}
+
+.strip2{
+    position:absolute;
+    bottom:0;
+    right:0;
+    width:250px;
+    height:18px;
+    background:#001f9e;
+    border-radius:10px 10px 0 0;
+}
+
+.content{
+    padding:40px;
+}
+
+.top{
+    display:flex;
+    justify-content:space-between;
+    margin-bottom:30px;
+}
+
+.invoice-title{
+    color:#003399;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+th{
+    background:#ccefff;
+    padding:10px;
+}
+
+td{
+    padding:15px;
+    text-align:center;
+    border-bottom:1px solid #ddd;
+}
+
+tfoot td{
+    font-weight:bold;
+}
+
+.footer{
+    display:flex;
+    justify-content:space-between;
+    margin-top:40px;
+    font-size:14px;
+}
+</style>
+
+</head>
+<body>
+
+<div class="invoice">
+
+    <div class="header">
+
+        <div class="header-text">
+            <h1>WEB<br>DESIGNER</h1>
+            <p>WWW.BRANDNAME.COM</p>
+        </div>
+
+        <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png">
+
+        <div class="strip1"></div>
+        <div class="strip2"></div>
+
+    </div>
+
+    <div class="content">
+
+        <div class="top">
+            <div>
+                <h1 class="invoice-title">INVOICE</h1>
+                <p>N° 0000125</p>
+            </div>
+
+            <div>
+                <h3>DATE</h3>
+                <p>18/05/2023</p>
+            </div>
+        </div>
+
+        <table>
+            <tr>
+                <th>ITEM DESCRIPTION</th>
+                <th>QTY</th>
+                <th>PRICE</th>
+            </tr>
+
+            <tr>
+                <td>Website Design Package</td>
+                <td>001</td>
+                <td>$5000</td>
+            </tr>
+
+            <tr>
+                <td>UI Design</td>
+                <td>001</td>
+                <td>$3000</td>
+            </tr>
+
+            <tr>
+                <td>Frontend Development</td>
+                <td>001</td>
+                <td>$4000</td>
+            </tr>
+
+            <tr>
+                <td>Hosting Setup</td>
+                <td>001</td>
+                <td>$1000</td>
+            </tr>
+
+            <tfoot>
+                <tr>
+                    <td colspan="2">TOTAL</td>
+                    <td>$13000</td>
+                </tr>
+            </tfoot>
+        </table>
+
+        <div class="footer">
+            <div>
+                <h4>PAYMENT METHOD</h4>
+                <p>Bank Transfer</p>
+
+                <br>
+
+                <h4>TERMS & CONDITIONS</h4>
+                <p>Payment due within 30 days.</p>
+            </div>
+
+            <div>
+                <h4>Your Address Here</h4>
+                <p>+91 9876543210</p>
+                <br>
+                <p>www.brandname.com</p>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>

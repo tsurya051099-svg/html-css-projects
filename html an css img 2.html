@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image No 2</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+            
+            
+        }
+       body{
+        display: flex;
+        background:fixed;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+       }
+       .container{
+        border-radius: 20px;
+        display: flex;
+        overflow: hidden;
+       box-shadow: 0 0 20px lightblue;
+        width: 1000px;
+        background-color: white;
+        
+        }
+      .left{
+        display: flex;
+        width: 50%;
+        padding: 40px;
+        text-align: center;
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: flex-start;
+       }
+      .left img{
+        display: block;
+        margin: auto;
+        width: 300px;
+        max-width: 100%;
+        
+        
+       }
+       .left h1{
+        margin-top: 20px;
+        color: blue;
+        font-size: 28px;
+        text-transform: uppercase;
+        
+        
+        
+        
+       }
+      .right{
+        width: 50%;
+        background-color: blueviolet;
+        padding: 30px;
+       
+       }
+       label{
+        display: block;
+        color: white;
+        margin-top: 10px;
+        margin-bottom: 5px;
+        font-size: 15px;
+        font-weight: bold;
+        letter-spacing: 1px;
+       }
+       input, textarea{
+        width: 100%;
+        padding: 12px;
+        border: none;
+        border-radius: 20px;
+        outline: none;
+        margin-bottom: 10px;
+    }
+    textarea{
+        border-radius: 10px;
+        resize: none;
+    }
+    button{
+        width: 100%;
+        padding: 10px;
+        border-radius: 10px;
+        border: none;
+        color: white;
+        background-color: blue;
+        font-weight: bold;
+        cursor: pointer;
+        margin-top: 15px;
+        text-transform: uppercase;
+        
+    }
+    button:hover{
+        background-color: green;
+    }
+</style>
+</head>
+<body>
+    <div class="container">
+    
+        <div class="left">
+
+        <img src="laptop-img 2.png">
+        <h1>GET IN TOUCH</h1>
+
+        </div>
+
+    
+
+    <div class="right">
+        <form>
+        <label>NAME</label>
+        <input type="text" placeholder="Full Name">
+        <label>COMPANY</label>
+        <input type="text" placeholder="Company Name">
+        <label>Phone</label>
+        <input type="number" placeholder="Enter ur Mobile Number">
+        <label>Email Address</label>
+        <input type="email" placeholder="Your Best Email Address">
+        <label>Message Subject</label>
+        <input type="text" placeholder="Brifly describe the subject">
+        <label>Message</label>
+        <textarea rows="5" cols="20"></textarea>
+        <button type="submit">SEND MESSAGE</button>
+        </form>
+    </div>
+    </div>
+    
+</body>
+</html>

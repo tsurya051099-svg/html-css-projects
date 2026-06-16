@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image No 1</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body{
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(to right, lightblue)
+        }
+        .container{
+            width: 70%;
+            display: flex;
+            justify-content: center;
+        }
+        .header{
+            width: 90%;
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            position: relative;
+           overflow: hidden;
+        }
+        nav{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .logo{
+            font-weight: bold;
+        }
+        nav ul{
+          display: flex;
+          list-style: none;
+          gap: 70px;
+        }
+        .content{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: 40px;
+        }
+        .left{
+            width: 40%;
+            z-index: 2;
+        }
+        .left h1{
+            font-size: 70px;
+            color: brown;
+
+        }
+        .left h2{
+            margin: 4px 0;
+            color: black;
+
+        }
+        .left p{
+            line-height: 25px;
+            color: black;
+        }
+        button{
+            margin-top: 25px;
+            padding: 10px 30px;
+            border-radius: 30px;
+            border: 2px solid;
+            background: white;
+            cursor: pointer;
+        }
+        .hastag{
+            
+            display: flex;
+            position: absolute;
+            align-items: center;
+            gap: 5px;
+            bottom: 30px;
+            font-size: medium;
+            }
+        
+            
+            
+        
+      
+
+
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <nav>
+                <div class="logo">YOURLOGO</div>
+                <ul>
+                    <li>Home</li>
+                    <li>About Us</li>
+                    <li>Services</li>
+                </ul>
+            </nav>
+            <div class="content">
+                <div class="left">
+                <h1>CMS</h1>
+                <h2>Content Management System</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Similique voluptatibus adipisci aspernatur quae natus modi dolore.</p>
+                <button>Try Now</button>
+            </div>
+            <div class="right">
+                <img src="laptop img.png"    width="300px" height="400px">
+            </div>
+            <div class="hastag">
+                
+
+               
+                <img src="fb.png" width="20px" height="30px"></a>
+                <img src="insta.png" width="20px" height="30px"></a>
+                <img src="twitter.png" width="20px" height="30px"></a> 
+                <p>#cmsystem</p>
+             
+             
+            </div>
+            </div>
+        </div>
+
+
+
+
+
+
+
+
+
+    </div>
+    
+</body>
+</html>
